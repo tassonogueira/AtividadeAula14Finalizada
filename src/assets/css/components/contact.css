@@ -1,0 +1,33 @@
+.btn-gradient {
+    background: linear-gradient(135deg, var(--secondary-color), var(--primary-color)) !important;
+    border: none !important;
+    color: white !important;
+    font-weight: 600;
+    padding: 0.75rem 2rem;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    margin-top: 1rem;
+    display: block !important;
+    width: 100%;
+}
+
+.btn-gradient:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(26, 188, 156, 0.3);
+    color: white !important;
+}
+
+/* Garantir que o botão seja visível */
+.modal-content .btn-gradient {
+    background: linear-gradient(135deg, #1ABC9C, #0d6efd) !important;
+    border: none !important;
+    color: white !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+/* Remover qualquer estilo que esconda o botão */
+.btn-gradient {
+    opacity: 1 !important;
+    visibility: visible !important;
+}

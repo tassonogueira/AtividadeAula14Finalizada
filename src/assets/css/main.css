@@ -1,0 +1,147 @@
+/* ===== IMPORTAÇÕES ===== */
+
+
+/* Sistema de Design */
+@import url('variables.css');
+
+/* Layout Base */
+@import url('layout.css');
+
+/* Botões */
+@import url('buttons.css');
+
+/* Animações e Efeitos */
+@import url('animations.css');
+
+/* Formulários */
+@import url('form.css');
+
+/* Componentes */
+@import url('components/header.css');
+@import url('components/hero.css');
+@import url('components/about.css');
+@import url('components/skills.css');
+@import url('components/projects.css');
+@import url('components/contact.css');
+@import url('components/footer.css');
+/* Sistema de Design */
+@import url('variables.css');
+
+/* Layout Base */
+@import url('layout.css');
+
+/* Animações e Efeitos */
+@import url('animations.css');
+
+/* Formulários */
+@import url('form.css');
+
+/* Componentes */
+@import url('components/header.css');
+@import url('components/hero.css');
+@import url('components/about.css');
+@import url('components/skills.css');
+@import url('components/projects.css');
+@import url('components/contact.css');
+@import url('components/footer.css');
+
+/* ===== ESTILOS GLOBAIS ===== */
+
+/* Scrollbar personalizada */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-light-secondary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary-color);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary-dark);
+}
+
+/* Selection */
+::selection {
+  background: var(--secondary-color);
+  color: white;
+}
+
+::-moz-selection {
+  background: var(--secondary-color);
+  color: white;
+}
+
+/* Focus outline para acessibilidade */
+*:focus {
+  outline: 2px solid var(--secondary-color);
+  outline-offset: 2px;
+}
+
+/* Loading state */
+.loading {
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+/* Print styles */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  
+  .section {
+    break-inside: avoid;
+  }
+}
+
+/* Estilo para a logo na navbar */
+.navbar-logo {
+  height: 35px;           /* Altura da logo */
+  width: auto;            /* Largura automática */
+  transition: all 0.3s ease;
+}
+
+.navbar-logo:hover {
+  transform: scale(1.05); /* Efeito hover suave */
+  opacity: 0.9;
+}
+
+/* Estilo para os links da navbar com contornos */
+.nav-link.text-info.fw-bold {
+  color: #ffffff !important; /* Cor azul principal */
+  text-shadow: 
+      -1px -1px 0 #000,   /* Contorno preto ↖ */
+      1px -1px 0 #000,    /* Contorno preto ↗ */
+      -1px 1px 0 #000,    /* Contorno preto ↙ */
+      1px 1px 0 #000,     /* Contorno preto ↘ */
+      0 0 2px #fff,       /* Contorno branco */
+      0 0 4px #fff;       /* Contorno branco mais forte */
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+/* Efeito hover */
+.nav-link.text-info.fw-bold:hover {
+  color: #ffffff !important;
+  text-shadow: 
+      -1px -1px 0 #000,
+      1px -1px 0 #000,
+      -1px 1px 0 #000,
+      1px 1px 0 #000,
+      0 0 3px #fff,
+      0 0 6px #fff;
+  transform: translateY(-2px);
+}
+
+/* Ajuste para mobile */
+@media (max-width: 768px) {
+  .navbar-logo {
+    height: 30px;         /* Um pouco menor no mobile */
+  }
+}
+

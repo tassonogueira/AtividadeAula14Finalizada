@@ -1,0 +1,33 @@
+/* Garantir que todos os botões sejam visíveis */
+.btn {
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+.btn-primary {
+    background: var(--primary-color) !important;
+    border-color: var(--primary-color) !important;
+    color: white !important;
+}
+
+.btn-secondary {
+    background: var(--secondary-color) !important;
+    border-color: var(--secondary-color) !important;
+    color: white !important;
+}
+
+/* Botões do Hero específicos */
+.hero-buttons .btn {
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+}
+
+/* Botão do modal de contato */
+.modal-content .btn-gradient {
+    background: linear-gradient(135deg, var(--secondary-color), var(--primary-color)) !important;
+    border: none !important;
+    color: white !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}

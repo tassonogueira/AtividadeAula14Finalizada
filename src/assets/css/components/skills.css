@@ -1,0 +1,76 @@
+/* Skills Section Melhorada */
+#habilidades {
+  padding: var(--spacing-xl) 0;
+}
+
+.skill-card {
+  transition: all 0.3s ease;
+  border: none !important;
+  overflow: hidden;
+  border-radius: var(--border-radius-lg);
+  height: 100%;
+}
+
+.skill-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.skill-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+  transition: left 0.6s;
+}
+
+.skill-card:hover::before {
+  left: 100%;
+}
+
+.skill-icon {
+  transition: transform 0.3s ease;
+}
+
+.skill-card:hover .skill-icon {
+  transform: scale(1.1);
+}
+
+.skill-title {
+  font-family: var(--font-primary);
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: var(--primary-color);
+}
+
+.skill-description {
+  color: var(--text-secondary);
+  margin-bottom: 1.5rem;
+  min-height: 60px;
+}
+
+/* Barras de progresso melhoradas */
+.skill-progress {
+  margin-top: 1.5rem;
+}
+
+.progress {
+  height: 10px; /* Mais grossa */
+  background: rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 0.5rem;
+}
+
+.progress-bar {
+  border-radius: 10px;
+  transition: width 1.5s ease-in-out; /* Transição mais suave */
+}
+
+.skill-percentage {
+  font-weight: 600;
+  color: var(--text-primary);
+}
